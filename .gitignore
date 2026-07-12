@@ -1,0 +1,27 @@
+# Maven build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Documents and Images (i2i Academy Rules)
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+
+# Temporary logs
+*.log
